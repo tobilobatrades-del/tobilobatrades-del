@@ -4,6 +4,18 @@ Engineer, AI developer and futures trader. I build my own trading software, and 
 
 Most of my code is private for now. Here is what it does.
 
+## Showcase
+
+ChartMason and TickMason are the tools I use for my own trading, and because I build them, I can change anything in them.
+
+**ChartMason replaying the NQ New York open on 5-second bars** ([on X](https://x.com/Tobilobatrades/status/2127771939884113942))
+
+![ChartMason replaying the NQ New York open on 5-second bars](media/chartmason-5s-replay.gif)
+
+**Four charts in sync (NQ, ES, MNQ, MES) through the Nov 18 open** ([on X](https://x.com/Tobilobatrades/status/2127767013913432523))
+
+![Four ChartMason charts replaying the Nov 18 open in sync](media/chartmason-4-charts.gif)
+
 ## ChartMason: my own charting platform
 
 A desktop charting app for futures (NQ, ES, MNQ, MES), built for my day-to-day work. It runs on my own market data.
