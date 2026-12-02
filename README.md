@@ -6,7 +6,7 @@ Most of my code is private for now. Here is what it does.
 
 ## Showcase
 
-ChartMason and TickMason are the tools I use for my own trading, and because I build them, I can change anything in them.
+I use ChartMason and TickMason for my own trading every day, and because I build them, I can change anything in them.
 
 **ChartMason replaying the NQ New York open on 5-second bars** ([on X](https://x.com/Tobilobatrades/status/2127771939884113942))
 
@@ -23,9 +23,9 @@ A desktop charting app for futures (NQ, ES, MNQ, MES), built for my day-to-day w
 - **15+ years of tick history**, with seconds-level detail back to 2010, plus live minute bars from TradeStation's market-data API (read only)
 - **Charts down to 5 seconds**, with up to four charts side by side that stay in sync (symbol, timeframe, crosshair, time range)
 - **Bar replay** that steps as small as 5 seconds and never shows a bar from the future, including inside indicators
-- **Drawing tools** (trend lines, Fibonacci, rectangles, long and short positions with risk/reward) and stay in step across windows within a second
-- **My own indicators**, ported from Pine Script
-- **Alerts** on price, indicators and economic news, sent to Windows and to my phone
+- **Drawing tools** (trend lines, Fibonacci, rectangles, long and short positions with risk/reward) that stay in step across windows within a second
+- **My own indicators**, written for the way I trade
+- **Alerts** on price, indicators and economic news, on my desktop
 - **A phone layout** for checking charts away from my desk
 
 Charting only. It has no way to place an order.
